@@ -1,87 +1,73 @@
-# 👋 Olá, eu sou Caroline Bento  
+# 👋 Olá, eu sou Caroline Bento
+<p align="left"> <a href="https://www.linkedin.com/in/carolinediasbento"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/> </a> <a href="mailto:caroline.diasbento@gmail.com"> <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/> </a> </p>
 
-<p align="left">
-  <a href="https://www.linkedin.com/in/carolinediasbento">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="mailto:caroline.diasbento@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-  </a>
-</p>
+💻 Analista de Redes e Infraestrutura </br>
+📍 Mais de 3 anos de experiência em redes e infraestrutura, atualmente atuando como Analista em Datacenter </br>
+🏅 MTCNA – MikroTik Certified Network Associate (ID: 2509NA1551)</br>
+🎓 Graduação em Superior Redes de Computadores (06/2026)
 
+# 🚀 Sobre mim
 
-💻 **Analista de Redes e Infraestrutura**  
-📍 Experiência em redes há mais de **3 anos**, atualmente no **primeiro ano como analista** em **Datacenter**.  
-🎓 Estudante de **Redes de Computadores**  
+Profissional focada em infraestrutura, redes e observabilidade, com experiência prática em ambientes críticos de produção. Criei esse portfólio papra incluir minhas documentações, laboratórios e, quem sabe, compartilhar conhecimentos.
 
----
+🔧 Atuação com MikroTik, pfSense, Zabbix, Grafana, Linux, Windows Server, SQL, Graylog, troubleshooting avançado e automação
 
-## 🚀 Sobre mim
-- 🔧 Experiência com **Mikrotik, pfSense, Zabbix, Grafana, Linux, Windows Server, SQL, troubleshooting avançado e automação**  
-- 📊 Foco em **observabilidade e segurança** de redes e infraestrutura  
-- 🎯 Atualmente estudando para certificações **Mikrotik** e **Zabbix**  
+📊 Forte interesse em monitoramento, disponibilidade, segurança e performance
 
----
+🎯 Atualmente estudando para novas certificações MikroTik e Zabbix
 
-## 🛠️ Tecnologias & Ferramentas  
-Ao longo da minha experiência em **redes e infraestrutura**, venho utilizando diversas ferramentas que me ajudam no dia a dia para **monitorar, gerenciar e automatizar ambientes** de TI.  
-Abaixo estão algumas das principais tecnologias com as quais trabalho:  
+🛠️ Tecnologias & Ferramentas
+
+Ferramentas que utilizo no dia a dia para monitorar, gerenciar e automatizar ambientes de TI:
 
 ## 🌐 Redes & Infra
-<p align="left">
-  <img src="https://img.shields.io/badge/Mikrotik-%23007ACC.svg?style=for-the-badge&logoColor=white"/>
-  <img src="https://img.shields.io/badge/pfSense-002B5C?style=for-the-badge&logo=pfsense&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Windows%20Server-0078D6?style=for-the-badge&logo=windows&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
-</p>
+<p align="left"> <img src="https://img.shields.io/badge/Mikrotik-293239?style=for-the-badge&logo=mikrotik&logoColor=white"/> <img src="https://img.shields.io/badge/pfSense-002B5C?style=for-the-badge&logo=pfsense&logoColor=white"/> <img src="https://img.shields.io/badge/Windows%20Server-0078D6?style=for-the-badge&logo=windows&logoColor=white"/> </p>
+
+## 🐧 Linux (Distribuições)
+<p align="left"> <img src="https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white"/> <img src="https://img.shields.io/badge/Fedora-294172?style=for-the-badge&logo=fedora&logoColor=white"/> <img src="https://img.shields.io/badge/Red%20Hat-EE0000?style=for-the-badge&logo=redhat&logoColor=white"/> </p>
 
 ## 📈 Observabilidade
-<p align="left">
-  <img src="https://img.shields.io/badge/Zabbix-CC0000?style=for-the-badge&logo=zabbix&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white"/>
-</p>
+<p align="left"> <img src="https://img.shields.io/badge/Zabbix-CC0000?style=for-the-badge&logo=zabbix&logoColor=white"/> <img src="https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white"/> </p>
 
 ## 🤖 Automação & Banco de Dados
-<p align="left">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white"/>
-  <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/>
-</p>
+<p align="left"> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/Bash-121011?style=for-the-badge&logo=gnu-bash&logoColor=white"/> <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"/> </p>
 
----
+## 🔍 Troubleshooting Avançado (Linux & Windows)
 
-### 🔍 Troubleshooting Avançado (Linux & Windows)
+Experiência na análise, diagnóstico e resolução de incidentes em ambientes Linux e Windows Server, garantindo alta disponibilidade e performance.
 
-Tenho experiência em diagnosticar e resolver problemas críticos em ambientes **Linux** e **Windows Server**, garantindo disponibilidade e performance dos sistemas.  
-Alguns exemplos de atividades que realizo:
+### 🐧 Linux
 
-- 🐧 **Linux**
-  - Análise de logs com `journalctl` e `/var/log/`  
-  - Troubleshooting de rede com `tcpdump`, `ss`, `netstat`, `traceroute`  
-  - Monitoramento de processos com `top`, `htop`, `dstat`  
-  - Gerenciamento de permissões e usuários  
+Análise de logs (journalctl, /var/log)
 
-- 🪟 **Windows Server**
-  - Diagnóstico com **Event Viewer** e **PowerShell**  
-  - Troubleshooting de rede com `ping`, `tracert`, `netsh`  
-  - Análise de performance com **Task Manager** e **Performance Monitor**  
-  - Troubleshooting de AD, DNS e DHCP  
+Troubleshooting de rede (tcpdump, ss, netstat, traceroute)
 
----
+Monitoramento de processos (top, htop, dstat)
 
-## 📌 Objetivos Atuais
-✔️ Fortalecer conhecimentos em **segurança e monitoramento**  
-✔️ Criar um portfólio de **labs práticos** aqui no GitHub  
-✔️ Conquistar certificações em **Mikrotik** e **Zabbix**  
+Gerenciamento de usuários e permissões
 
----
+### 🪟 Windows Server
 
-## 📊 Estatísticas do GitHub  
+Diagnóstico com Event Viewer e PowerShell
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=carolinebento-networks&show_icons=true&theme=dark)  
+Troubleshooting de rede (ping, tracert, netsh)
 
----
+Análise de performance (Task Manager, Performance Monitor)
 
+Configuração e troubleshooting de AD, DNS e DHCP
 
-⚡ *"Infraestrutura confiável começa com observabilidade e segurança."*  
+# 📌 Objetivos Atuais
 
+✔️ Aprofundar conhecimentos em infraestrutura, redes e monitoramento </br>
+✔️ Construir um portfólio de labs práticos e documentações técnicas </br>
+✔️ Conquistar novas certificações, especialmente MikroTik e Zabbix </br>
+
+# 🎯 Roadmap de Estudos
+
+⏳ MTCRE / MTCWE</br>
+
+⏳ Zabbix Certified Specialist</br>
+
+⏳ Automação com Ansible</br>
+
+⏳ Observabilidade avançada e segurança de redes
